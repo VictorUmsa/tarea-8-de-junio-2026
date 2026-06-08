@@ -1,0 +1,341 @@
+body {
+    background-color: #FDF1DC;
+    padding: 5px;
+    margin: 5px;
+}
+
+.inicio {
+    background-color: #502314;
+    color: #F2A900;
+    padding: 5px;
+    margin: 5px;
+    text-align: center;
+}
+
+.menu {
+    background-color: #ED1C24;
+    padding: 5px;
+    margin: 5px;
+    border: 5px solid black;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.menu h3 {
+    color: white;
+    margin: 5px 0;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li {
+    margin: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #F2A900;
+}
+
+.contenido {
+    background-color: white;
+    padding: 5px;
+    margin: 5px;
+    border: 2px solid black;
+}
+
+.cosas {
+    text-align: justify;
+}
+
+.des {
+    background-color: #502314;
+    color: white;
+    padding: 5px;
+    margin: 5px;
+    text-align: center;
+}
+
+.contenedor-principal {
+    width: 100%;
+}
+
+.columna-menu {
+    width: 25%;
+    vertical-align: top;
+}
+
+.columna-contenido {
+    width: 75%;
+    vertical-align: top;
+}
+
+.imagen-adaptable {
+    width: 300px;
+    display: block;
+    margin: auto;
+    border: 2px solid black;
+}
+
+.tabla-datos {
+    width: 100%;
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.tabla-datos th {
+    background-color: #F2A900;
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.tabla-datos td {
+    background-color: white;
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.tabla-cuadricula {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.tabla-cuadricula td {
+    width: 50%;
+    padding: 10px;
+    background-color: #ffffff;
+    border: 1px dashed gray;
+}
+
+.bandera-h {
+    width: 200px;
+    height: 120px;
+    margin: auto;
+    border: 1px solid black;
+}
+
+.rojo-h {
+    background-color: #ED1C24;
+    height: 40px;
+}
+
+.amarillo-h {
+    background-color: #F2A900;
+    height: 40px;
+}
+
+.verde-h {
+    background-color: #00cf8a;
+    height: 40px;
+}
+
+.rec-exterior {
+    width: 200px;
+    height: 120px;
+    background-color: #502314;
+    margin: auto;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.rec-medio {
+    width: 100%;
+    height: 100%;
+    background-color: #F2A900;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.rec-interior {
+    width: 100%;
+    height: 100%;
+    background-color: #ED1C24;
+}
+
+.bandera-v {
+    width: 200px;
+    height: 120px;
+    margin: auto;
+    border: 1px solid black;
+}
+
+.rojo-v {
+    background-color: #ED1C24;
+    width: 33.3%;
+    height: 100%;
+    float: left;
+}
+
+.amarillo-v {
+    background-color: #F2A900;
+    width: 33.3%;
+    height: 100%;
+    float: left;
+}
+
+.verde-v {
+    background-color: #00cf8a;
+    width: 33.4%;
+    height: 100%;
+    float: left;
+}
+
+.circulo-exterior {
+    width: 120px;
+    height: 120px;
+    background-color: #502314;
+    border-radius: 50%;
+    margin: auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.circulo-medio {
+    width: 100%;
+    height: 100%;
+    background-color: #F2A900;
+    border-radius: 50%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.circulo-interior {
+    width: 100%;
+    height: 100%;
+    background-color: #ED1C24;
+    border-radius: 50%;
+}
+.mi-formulario {
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+}
+
+.mi-formulario label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.mi-formulario input, .mi-formulario textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid black;
+    box-sizing: border-box;
+}
+
+.mi-formulario button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #ED1C24;
+    color: white;
+    font-weight: bold;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.mi-formulario button:hover {
+    background-color: #F2A900;
+    color: #502314;
+}
+.caja-conversor {
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+}
+
+.caja-conversor label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.caja-conversor input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid black;
+    box-sizing: border-box;
+}
+
+.caja-conversor button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #ED1C24;
+    color: white;
+    font-weight: bold;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.caja-conversor button:hover {
+    background-color: #F2A900;
+    color: #502314;
+}
+
+#numSalida {
+    background-color: #ededed;
+    font-weight: bold;
+    color: #502314;
+}
+.caja-clima {
+    width: 100%;
+    max-width: 400px;
+    margin: auto;
+    text-align: center;
+}
+
+.caja-clima h1 {
+    font-size: 22px;
+    color: #ED1C24;
+}
+
+.caja-clima input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.caja-clima button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #ED1C24;
+    color: white;
+    font-weight: bold;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+.caja-clima button:hover {
+    background-color: #F2A900;
+    color: #502314;
+}
+
+#resultado {
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto 0 auto;
+    padding: 15px;
+    background-color: #FDF1DC;
+    border: 2px solid #502314;
+    font-weight: bold;
+    text-align: center;
+    box-sizing: border-box;
+}

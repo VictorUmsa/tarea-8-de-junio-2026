@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINK PODEROSO</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+
+    <header>
+        <div class="inicio">
+            <h1>EL CLIMA</h1>
+        </div>
+    </header>
+
+    <table class="contenedor-principal">
+        <tr>
+            <td class="columna-menu">
+                <nav class="menu">
+                    <h3>MENU</h3>
+                    <ul class="cosas">
+                        <li><a href="pag1.html">DETALLES</a></li>
+                        <li><a href="pag2.html">SIMBOLOS</a></li>
+                        <li><a href="pag3.html">FORMULARIO</a></li>
+                        <li><a href="pag4.html">CONVERSOR DE BASES</a></li>
+                        <li><a href="pag5.html">LINK PODEROSO</a></li>
+                        <li><a href="../index.html">INICIO</a></li>
+                    </ul>
+                </nav>
+            </td>
+            
+            <td class="columna-contenido">
+                <section class="contenido">
+                    
+                    <div class="caja-clima">
+                        <h1>CONSULTA EL CLIMA</h1>
+                        <form>
+                            <input type="text" id="ciudad" placeholder="INGRESE LA CIUDAD">
+                            <button type="button" onclick="obtenerClima()">CONSULTAR</button>
+                        </form>
+                    </div>
+                    
+                    <div id="resultado"></div>
+
+                </section>
+            </td>
+        </tr>
+    </table>
+
+    <footer>
+        <div class="des">
+            <h3>DESARROLLADO POR: VICTOR HUGO MAMANI ASQUICHO</h3>
+        </div>
+    </footer>
+
+    <script src="../js/ejer.js"></script>
+</body>
+</html>
